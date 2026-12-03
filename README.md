@@ -12,7 +12,7 @@ Read the classified dossier, install the Worship Protocol, get exposed to memes,
 
 ## Credits
 
-- Idea, script, art direction, visuals, copy and testing — **Anya Timofeeva**, visual brand designer · [Telegram](https://t.me/annatimopheeva)
+- Idea, script, art direction, visuals, copy and testing — **Anya Timofeeva**, graphic & communication designer · [Telegram](https://t.me/annatimopheeva)
 - Code — written with **Claude** (Anthropic) under my direction
 - Built from idea to launch in 3 working days
 
